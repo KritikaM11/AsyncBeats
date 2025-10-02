@@ -1,0 +1,211 @@
+#rightdiv {
+    position: relative;
+    width: 70vw;
+    height: 82vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin-right: 15px;
+    background: linear-gradient(to bottom, #ffffff1f, #1f1f1f91);
+}
+
+.rightdiv-in-1-in h3:hover,
+.rightdiv-in-1-in h2:hover,
+.rightdiv-in-2-in h3:hover,
+.rightdiv-in-2-in h2:hover {
+    text-decoration: underline;
+    text-decoration-color: #fff;
+    text-decoration-thickness: 1.5px;
+    cursor: pointer;
+}
+
+#rightdiv::-webkit-scrollbar {
+    background-color: transparent;
+}
+
+#rightdiv::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.271);
+    width: 27px;
+}
+
+#h2 {
+    padding: 25px 40px 0;
+    height: 48px;
+    display: flex;
+}
+
+#h2 h2 {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+
+#rightdiv-in-1 {
+    padding: 0 25px;
+    height: 320px;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+}
+
+#rightdiv-in-1::-webkit-scrollbar {
+    display: none;
+}
+
+.rightdiv-in-1-in {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 177px;
+    max-height: 275px;
+    position: relative;
+    cursor: pointer;
+    padding: 10px;
+    background-color: transparent;
+    transition: all 0.5 ease;
+}
+
+.rightdiv-in-1-in img {
+    height: 177px;
+    width: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.rightdiv-in-1-in:hover {
+    background-color: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+
+}
+.rightdiv-in-1-in h3 {
+    font-size: 15px;
+}
+
+.rightdiv-in-1-in p {
+    font-size: 13px;
+    line-height: 18px;
+    color: #a7a7a7;
+    min-height: 30px;
+    font-weight: 600;
+}
+
+.play {
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    background-color: rgba(74, 212, 74, 0.99);
+    border-radius: 50%;
+    bottom: 39%;
+    right: 9%;
+    border: none;
+    opacity: 0;
+    transform: translateY(20px);
+    cursor: pointer;
+}
+
+.play img {
+    width: 40%;
+    height: 40%;
+}
+
+.rightdiv-in-1-in:hover .play {
+    opacity: 1;
+    transition: all 0.1s ease-in-out;
+    transform: translateY(0px);
+}
+
+.rightdiv-in-1-in:hover .play:hover,
+.rightdiv-in-2-in:hover .play:hover {
+    transform: scale(1.05);
+    background-color: rgba(99, 200, 99, 0.99);
+    ;
+}
+
+#rightdiv-in-2 {
+    padding: 0 25px;
+    height: 270px;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+#rightdiv-in-2::-webkit-scrollbar {
+    display: none;
+}
+
+.rightdiv-in-2-in {
+    position: relative;
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 177px;
+    height: 230px;
+    border-radius: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.rightdiv-in-2-in:hover {
+    background-color: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+
+}
+
+.rightdiv-in-2-in:hover .play {
+    opacity: 1;
+    transition: all 0.1s ease-in-out;
+    transform: translateY(0px);
+}
+
+.rightdiv-in-2-in img {
+    height: 75.36%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.rightdiv-in-2-in h3 {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.rightdiv-in-2-in p {
+    font-size: 13px;
+    color: #a7a7a7;
+    min-height: 30px;
+    margin: 0;
+    font-weight: 600;
+}
+
+
+@media (max-width: 900px) {
+
+    #leftdiv {
+        position: absolute;
+        width: 350px;
+        transform: translateX(-100%);
+        z-index: 3;
+        transition: all 0.3s;
+        background-color: #000000f0;
+        padding-right: 15px;
+    }
+.crossicon{
+    display: block;
+}
+    .line {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    #rightdiv {
+        flex-grow: 0.97;
+    }
+}

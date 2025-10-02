@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    color: white;
+}
+
+body,
+html {
+    background-color: black;
+    overflow: hidden;
+}
+
+#nav-bar {
+    width: 100vw;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+#nav-bar #nav-in-1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    flex: 1;
+}
+
+#nav-bar #nav-in-2 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo-img {
+    width: 62px;
+    height: 62px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.home-img {
+    width: 48px;
+    height: 48px;
+    background-color: #1f1f1f;
+    border-radius: 50%;
+    position: relative;
+    cursor: pointer;
+}
+
+.home-img img {
+    width: 28px;
+    height: 28.89px;
+    position: absolute;
+    top: 18%;
+    left: 22%;
+}
+
+.home-img:hover {
+    transform: scale(1.05);
+    transition: all 0.2s ease;
+    background-color: #2a2a2a;
+}
+
+.nav-input {
+    display: flex;
+    height: 48px;
+    position: relative;
+    width: fit-content;
+}
+
+.nav-input img {
+    width: 30px;
+    height: 28px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    cursor: pointer;
+}
+
+.nav-input input {
+    background-color: #1f1f1f;
+    border-radius: 30px;
+    width: 30vw;
+    color: white;
+    padding: 0 0 0 50px;
+    font-size: 1.1vw;
+    font-weight: 400;
+    border: none;
+}
+
+.nav-input input::placeholder {
+    color: #ffffff99;
+}
+
+.nav-in-2-1 {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-in-2-1 h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #b3b3b3;
+    cursor: pointer;
+}
+
+.nav-in-2-1 h3:hover,
+.nav-in-2-2:hover,
+#nav-in-2 h4:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+.line {
+    width: 1.5px;
+    height: 26px;
+    background-color: white;
+}
+
+.nav-in-2-2 {
+    display: flex;
+    gap: 7px;
+    cursor: pointer;
+}
+
+.nav-in-2-2 .arrow {
+    width: 13px;
+    height: 13px;
+    background-color: black;
+    border-radius: 50%;
+    border: 2px solid #b3b3b3;
+    position: relative;
+}
+
+.nav-in-2-2 .arrow img {
+    width: 12px;
+    height: 10px;
+    position: absolute;
+    top: 1.2px;
+    left: 1px;
+
+}
+
+.nav-in-2-2 h4 {
+    color: #b3b3b3;
+}
+
+#nav-in-2 h4 {
+    color: #b3b3b3;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#nav-in-2 button {
+    width: 108px;
+    height: 48px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-right: 10px;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+#nav-in-2 button:hover {
+    transform: scale(1.05);
+}
+
+.hamburger {
+    width: 25px;
+    height: 35px;
+    margin-left: 15px;
+    display: none;
+    cursor: pointer;
+}
+
+/* media queries */
+@media (max-width: 1150px) {
+    .nav-in-2-1 {
+        display: none;
+    }
+}
+
+@media (max-width : 750px) {
+    .nav-in-2-2 {
+        display: none;
+    }
+
+    #footer {
+        padding: 0px;
+        height: 15vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-song-info {
+        width: 80vw;
+        margin-left: -70px;
+        
+    }
+    #right-footer {
+        margin-right: -10px;
+    }
+
+}
+
+@media (max-width : 600px) {
+    .nav-input {
+        display: none;
+    }
+
+    .rightimg {
+        display: none;
+    }
+
+    .home-img {
+        display: none;
+    }
+}
